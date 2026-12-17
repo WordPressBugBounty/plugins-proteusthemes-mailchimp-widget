@@ -1,9 +1,9 @@
-=== Mailchimp Widget by ProteusThemes ===
+=== ProteusThemes Mailchimp Widget ===
 Contributors: capuderg, cyman, Prelc, proteusthemes
-Tags: email, newsletter, widget, mailchimp, wordpress, form, plugin, subscribe, landing page
+Tags: mailchimp, newsletter, subscribe, widget, email
 Requires at least: 4.6
-Tested up to: 5.4.1
-Stable tag: 1.0.6
+Tested up to: 7.2
+Stable tag: 1.0.7
 License: GPLv3 or later
 
 Capture your visitor's email address and subscribe them to your newsletter campaign with this simple Mailchimp widget plugin!
@@ -25,14 +25,14 @@ Please refer to the official [GitHub repository](https://github.com/proteustheme
 **From your WordPress dashboard**
 
 1. Visit 'Plugins > Add New',
-2. Search for 'Mailchimp widget by ProteusThemes' and install the plugin,
-3. Activate 'Mailchimp widget by ProteusThemes' from your Plugins page.
+2. Search for 'ProteusThemes Mailchimp Widget' and install the plugin,
+3. Activate 'ProteusThemes Mailchimp Widget' from your Plugins page.
 
 **From WordPress.org**
 
-1. Download 'Mailchimp widget by ProteusThemes'.
+1. Download 'ProteusThemes Mailchimp Widget'.
 2. Upload the 'proteusthemes-mailchimp-widget' directory to your '/wp-content/plugins/' directory, using your favorite method (ftp, sftp, scp, etc...)
-3. Activate 'Mailchimp widget by ProteusThemes' from your Plugins page.
+3. Activate 'ProteusThemes Mailchimp Widget' from your Plugins page.
 
 **Once the plugin is activated you will find the widget (Mailchimp by ProteusThemes) in Appearance -> Widgets or in your page builder, if it supports widgets**
 
@@ -65,6 +65,12 @@ add_filter( 'pt-mcw/form_texts', 'pt_mcw_form_texts' );
 3. Widget frontend with styled design
 
 == Changelog ==
+
+= 1.0.7 =
+
+* Renamed the plugin to ProteusThemes Mailchimp Widget, to follow the WordPress.org trademark rules. The widget and its settings stay the same
+* Security hardening
+* Tested with WP 7.2
 
 = 1.0.6 =
 
